@@ -1,0 +1,10 @@
+id: RLT-FML-001
+source_commit: d6a3c4516643423ff279dcfa9c7752ef2b0f7fa8
+primitive_sha256: fec59dd2fbf6c3dfba949b4df59f4ca8f2ee7dfa0a8a9cc533225ceaf02f7feb
+expected_tasks: 48
+expected_log_gap_calls: 300
+candidate_cases: 30919
+absolute_tolerance: 1.0e-14
+oracle_precision_synthetic: 1000
+oracle_precision_registered: 80
+status: REPLAY_PENDING
